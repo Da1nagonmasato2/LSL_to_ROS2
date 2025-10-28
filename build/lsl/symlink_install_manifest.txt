@@ -1,0 +1,16 @@
+/home/aokilab/lab/lsl_ws/install/lsl/lib/lsl/lsl_node
+/home/aokilab/lab/lsl_ws/install/lsl/share/ament_index/resource_index/package_run_dependencies/lsl
+/home/aokilab/lab/lsl_ws/install/lsl/share/ament_index/resource_index/parent_prefix_path/lsl
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/ament_prefix_path.sh
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/ament_prefix_path.dsv
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/path.sh
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/path.dsv
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.bash
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.sh
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.zsh
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.dsv
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/package.dsv
+/home/aokilab/lab/lsl_ws/install/lsl/share/ament_index/resource_index/packages/lsl
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/cmake/lslConfig.cmake
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/cmake/lslConfig-version.cmake
+/home/aokilab/lab/lsl_ws/install/lsl/share/lsl/package.xml

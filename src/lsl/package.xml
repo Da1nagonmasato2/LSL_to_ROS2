@@ -1,0 +1,15 @@
+<package format="3">
+  <name>lsl</name>
+  <version>0.0.0</version>
+  <description>lsl package</description>
+  <maintainer email="your@email.com">Your Name</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
+

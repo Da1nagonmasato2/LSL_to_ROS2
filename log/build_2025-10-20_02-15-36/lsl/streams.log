@@ -1,0 +1,50 @@
+[0.008s] Invoking command in '/home/aokilab/lab/lsl_ws/build/lsl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aokilab/lab/lsl_ws/install:/opt/ros/humble /usr/bin/cmake /home/aokilab/lab/lsl_ws/src/lsl -DCMAKE_INSTALL_PREFIX=/home/aokilab/lab/lsl_ws/install/lsl
+[0.015s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.015s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.016s]   CMake.
+[0.016s] 
+[0.016s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.016s]   to tell CMake that the project requires at least <min> but has been updated
+[0.016s]   to work with policies introduced by <max> or earlier.
+[0.016s] 
+[0.016s] [0m
+[0.020s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.135s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.140s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.156s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.158s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.161s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.166s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.173s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.193s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.194s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.266s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.341s] -- Configuring done (0.3s)
+[0.346s] -- Generating done (0.0s)
+[0.347s] -- Build files have been written to: /home/aokilab/lab/lsl_ws/build/lsl
+[0.352s] Invoked command in '/home/aokilab/lab/lsl_ws/build/lsl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aokilab/lab/lsl_ws/install:/opt/ros/humble /usr/bin/cmake /home/aokilab/lab/lsl_ws/src/lsl -DCMAKE_INSTALL_PREFIX=/home/aokilab/lab/lsl_ws/install/lsl
+[0.352s] Invoking command in '/home/aokilab/lab/lsl_ws/build/lsl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aokilab/lab/lsl_ws/install:/opt/ros/humble /usr/bin/cmake --build /home/aokilab/lab/lsl_ws/build/lsl -- -j22 -l22
+[0.381s] [ 50%] [32mBuilding CXX object CMakeFiles/lsl_node.dir/src/lsl_to_ros.cpp.o[0m
+[2.623s] [100%] [1m[32mLinking CXX executable lsl_node[0m
+[2.720s] [100%] Built target lsl_node
+[2.727s] Invoked command in '/home/aokilab/lab/lsl_ws/build/lsl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aokilab/lab/lsl_ws/install:/opt/ros/humble /usr/bin/cmake --build /home/aokilab/lab/lsl_ws/build/lsl -- -j22 -l22
+[2.733s] Invoking command in '/home/aokilab/lab/lsl_ws/build/lsl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aokilab/lab/lsl_ws/install:/opt/ros/humble /usr/bin/cmake --install /home/aokilab/lab/lsl_ws/build/lsl
+[2.734s] -- Install configuration: ""
+[2.735s] -- Execute custom install script
+[2.735s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/lib/lsl/lsl_node
+[2.735s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/ament_index/resource_index/package_run_dependencies/lsl
+[2.735s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/ament_index/resource_index/parent_prefix_path/lsl
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/ament_prefix_path.sh
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/ament_prefix_path.dsv
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/path.sh
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/environment/path.dsv
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.bash
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.sh
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.zsh
+[2.736s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/local_setup.dsv
+[2.736s] -- Symlinking: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/package.dsv
+[2.739s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/ament_index/resource_index/packages/lsl
+[2.739s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/cmake/lslConfig.cmake
+[2.739s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/cmake/lslConfig-version.cmake
+[2.739s] -- Up-to-date symlink: /home/aokilab/lab/lsl_ws/install/lsl/share/lsl/package.xml
+[2.741s] Invoked command in '/home/aokilab/lab/lsl_ws/build/lsl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aokilab/lab/lsl_ws/install:/opt/ros/humble /usr/bin/cmake --install /home/aokilab/lab/lsl_ws/build/lsl

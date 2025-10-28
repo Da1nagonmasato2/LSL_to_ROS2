@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/aokilab/lab/lsl_ws/build/lsl/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
